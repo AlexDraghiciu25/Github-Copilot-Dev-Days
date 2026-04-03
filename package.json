@@ -11,5 +11,21 @@
   "dependencies": {
     "@astrojs/node": "^9.4.6",
     "astro": "^5.14.4"
-  }
+  },
+  "description": "<!-- l10n-sync: source-file=\"README.md\" -->\r # 🎮 Mona Mayhem",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AlexDraghiciu25/Github-Copilot-Dev-Days.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/AlexDraghiciu25/Github-Copilot-Dev-Days/issues"
+  },
+  "homepage": "https://github.com/AlexDraghiciu25/Github-Copilot-Dev-Days#readme"
 }
